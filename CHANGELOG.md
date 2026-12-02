@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2026-12-02
+### Fixes
+* Fixed an oversight causing the admin dashboard to fail to load when discordbot is not installed.
+
 ## 1.0.4 - 2026-10-22
 ### Changes
 * Added a warning to the discord recruitment settings card if `aadiscordbot.cogs.recruit_me` is enabled.
